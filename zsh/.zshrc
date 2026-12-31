@@ -212,7 +212,7 @@ vcs_precmd() {
     fi
 }
 ps1_host() {
-    if [[ -n "$SSH_CONNECTION" ]]; then
+    if [[ -n "$SSH_CONNECTION" || -n "$REX_BLOCK" ]]; then
         print "[$HOST] "
     fi
 }

@@ -3,3 +3,5 @@ zed/prompts/**/*
 jgit
 configstore
 zsh/.zsh_sessions
+
+.DS_Store
