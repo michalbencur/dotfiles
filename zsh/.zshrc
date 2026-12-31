@@ -1,6 +1,8 @@
 # .local (Mise, Claude Code)
 export PATH=$HOME/.local/bin:$PATH
 
+autoload -Uz compinit && compinit
+
 if [[ -f "/opt/homebrew/bin/brew" ]] then
   # If you're using macOS, you'll want this enabled
   eval "$(/opt/homebrew/bin/brew shellenv)"
@@ -16,8 +18,6 @@ fi
 if command -v kubectl &>/dev/null; then
     source <(kubectl completion zsh)
 fi
-
-autoload -Uz compinit && compinit
 
 # Keybindings
 bindkey -e
